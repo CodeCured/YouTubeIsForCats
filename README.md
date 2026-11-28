@@ -42,7 +42,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | [GBC Cats](https://youtube.com/@gbccats) | 8 | 49k | 14k |
 | [Ginger Kitties Four](https://youtube.com/@gingerkittiesfour) | 518 | 410k | 160M |
 | [Hot Rocket Bengal Cats](https://youtube.com/@hotrocketbengalcats) | 27 | 12k | 3.8M |
-| [Jennifer Morales - Feline Films](https://youtube.com/@jennifermoralesfelinefilms) | 934 | 22k | 3.6M |
+| [Jennifer Morales - Feline Films](https://youtube.com/@jennifermoralesfelinefilms) | 935 | 23k | 3.6M |
 | [The Kits Cats](https://youtube.com/@drnworbskitscats) | 878 | 109k | 50M |
 | [Kitten Academy](https://youtube.com/@kittenacademy) | 3.1k | 235k | 34M |
 | [Kittipandas](https://youtube.com/@kittipandas) | 46 | 684 | 18k |
@@ -57,7 +57,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | [My Kitti Cats](https://youtube.com/@mykitticats) | 262 | 6.4k | 305k |
 | [Ozzie and Zeke](https://youtube.com/@ozzieandzeke) | 577 | 1.5k | 455k |
 | [Pastel Cat World](https://youtube.com/@pastelcatworld) | 3.0k | 314k | 289M |
-| [pawsthekitty](https://youtube.com/@pawsthekitty) | 112 | 660 | 132k |
+| [pawsthekitty](https://youtube.com/@pawsthekitty) | 112 | 659 | 132k |
 | [Oriental Cats Rexton dynamic-channel-data Bella](https://youtube.com/@rextonorientalcat) | 176 | 3.8k | 1.3M |
 | [Sho Ko](https://youtube.com/@shortyandkodi) | 510 | 363k | 178M |
 | [Snoopy and Doby](https://youtube.com/@snoopyanddoby) | 194 | 4.4k | 1.1M |
@@ -74,14 +74,14 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | [CAT TV](https://youtube.com/@cattvgames) | 716 | 140k | 59M |
 | [Patsy's Garden](https://youtube.com/@patsysgarden) | 130 | 43k | 19M |
 | [Paul Dinning](https://youtube.com/@pauldinningvideosforcats) | 1.8k | 839k | 698M |
-| [Red Squirrel Studios](https://youtube.com/@redsquirrelstudios) | 217 | 135k | 65M |
+| [Red Squirrel Studios](https://youtube.com/@redsquirrelstudios) | 217 | 135k | 66M |
 | [Relax My Cat - Relaxing Music for Cats](https://youtube.com/@relaxmycat) | 3.0k | 1.1M | 342M |
 
 ### Cat Animations
 
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
-| [Simon's Cat](https://youtube.com/@simonscat) | 857 | 6.7M | 1.9B |
+| [Simon's Cat](https://youtube.com/@simonscat) | 858 | 6.7M | 1.9B |
 | [Simon's Cat Extra](https://youtube.com/@simonscatextra) | 1.2k | 966k | 287M |
 
 ### Cat Charities / Rescue
