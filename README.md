@@ -58,7 +58,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | [Ozzie and Zeke](https://youtube.com/@ozzieandzeke) | 577 | 1.5k | 455k |
 | [Pastel Cat World](https://youtube.com/@pastelcatworld) | 3.0k | 314k | 289M |
 | [pawsthekitty](https://youtube.com/@pawsthekitty) | 112 | 657 | 132k |
-| [Oriental Cats Rexton dynamic-channel-data Bella](https://youtube.com/@rextonorientalcat) | 176 | 3.8k | 1.3M |
+| [Oriental Cats Rexton dynamic-channel-data Bella](https://youtube.com/@rextonorientalcat) | 176 | 3.8k | 1.4M |
 | [Sho Ko](https://youtube.com/@shortyandkodi) | 510 | 363k | 178M |
 | [Snoopy and Doby](https://youtube.com/@snoopyanddoby) | 194 | 4.4k | 1.1M |
 | [Talking Kitty Cat](https://youtube.com/@stevecash83) | 166 | 3.0M | 1.1B |
@@ -71,7 +71,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
 | [Birder King](https://youtube.com/@birderking) | 285 | 306k | 228M |
-| [CAT TV](https://youtube.com/@cattvgames) | 718 | 140k | 59M |
+| [CAT TV](https://youtube.com/@cattvgames) | 719 | 140k | 59M |
 | [Patsy's Garden](https://youtube.com/@patsysgarden) | 130 | 43k | 19M |
 | [Paul Dinning](https://youtube.com/@pauldinningvideosforcats) | 1.8k | 840k | 699M |
 | [Red Squirrel Studios](https://youtube.com/@redsquirrelstudios) | 217 | 135k | 66M |
@@ -81,8 +81,8 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
-| [Simon's Cat](https://youtube.com/@simonscat) | 860 | 6.7M | 1.9B |
-| [Simon's Cat Extra](https://youtube.com/@simonscatextra) | 1.2k | 967k | 288M |
+| [Simon's Cat](https://youtube.com/@simonscat) | 861 | 6.7M | 1.9B |
+| [Simon's Cat Extra](https://youtube.com/@simonscatextra) | 1.2k | 968k | 288M |
 
 ### Cat Charities / Rescue
 
