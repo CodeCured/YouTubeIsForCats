@@ -55,7 +55,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | [Miaou](https://youtube.com/@miaou-cat) | 6.8k | 149k | 133M |
 | [My 3 Feral Cats](https://youtube.com/@my3feralcats) | 3.2k | 3.2k | 1.3M |
 | [My Kitti Cats](https://youtube.com/@mykitticats) | 262 | 6.4k | 305k |
-| [Ozzie and Zeke](https://youtube.com/@ozzieandzeke) | 577 | 1.5k | 455k |
+| [Ozzie and Zeke](https://youtube.com/@ozzieandzeke) | 578 | 1.5k | 455k |
 | [Pastel Cat World](https://youtube.com/@pastelcatworld) | 3.0k | 314k | 289M |
 | [pawsthekitty](https://youtube.com/@pawsthekitty) | 112 | 657 | 132k |
 | [Oriental Cats Rexton dynamic-channel-data Bella](https://youtube.com/@rextonorientalcat) | 176 | 3.8k | 1.4M |
@@ -70,10 +70,10 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
-| [Birder King](https://youtube.com/@birderking) | 286 | 306k | 229M |
+| [Birder King](https://youtube.com/@birderking) | 285 | 306k | 229M |
 | [CAT TV](https://youtube.com/@cattvgames) | 722 | 141k | 60M |
 | [Patsy's Garden](https://youtube.com/@patsysgarden) | 130 | 43k | 19M |
-| [Paul Dinning](https://youtube.com/@pauldinningvideosforcats) | 1.8k | 840k | 699M |
+| [Paul Dinning](https://youtube.com/@pauldinningvideosforcats) | 1.8k | 840k | 700M |
 | [Red Squirrel Studios](https://youtube.com/@redsquirrelstudios) | 217 | 136k | 67M |
 | [Relax My Cat - Relaxing Music for Cats](https://youtube.com/@relaxmycat) | 3.0k | 1.1M | 342M |
 
