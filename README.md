@@ -19,7 +19,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | [Lil BUB](https://youtube.com/@lilbub) | 279 | 323k | 61M |
 | [Mico Kitty](https://youtube.com/@micokitty) | 903 | 4.3k | 1.1M |
 | [IAmNalaCat](https://youtube.com/@iamnalacat) | 109 | 29k | 1.3M |
-| [N2 Cat Crew](https://youtube.com/@n2catcrew) | 337 | 158k | 60M |
+| [N2 Cat Crew](https://youtube.com/@n2catcrew) | 338 | 158k | 60M |
 | [Puko's Porch](https://youtube.com/@pukosporch) | 89 | 1.7k | 362k |
 | [CatPusic Team](https://youtube.com/@catpusicteam) | 359 | 2.1M | 878M |
 | [Cat Roxy Rocker Kitty](https://youtube.com/@rockerroxy) | 116 | 3.2k | 211k |
@@ -35,7 +35,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | [Arirang은 고양이들 내가 주인](https://youtube.com/@아리랑은고양이들) | 742 | 583k | 337M |
 | [Bad Cat](https://youtube.com/@badcattube) | 58 | 84k | 11M |
 | [CATMANTOO](https://youtube.com/@catmantoo) | 91 | 230k | 92M |
-| [CatVantage Story](https://youtube.com/@catvantagestory) | 54 | 5.4k | 902k |
+| [CatVantage Story](https://youtube.com/@catvantagestory) | 54 | 5.4k | 903k |
 | [Cole and Marmalade](https://youtube.com/@coleandmarmalade) | 503 | 1.4M | 445M |
 | [Dream dynamic-channel-data Diamond Cats](https://youtube.com/@dreamdiamondcats) | 72 | 413 | 124k |
 | [Funnycatsandnicefish](https://youtube.com/@funnycatsandnicefish) | 376 | 543k | 189M |
@@ -46,7 +46,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | [The Kits Cats](https://youtube.com/@drnworbskitscats) | 878 | 109k | 50M |
 | [Kitten Academy](https://youtube.com/@kittenacademy) | 3.1k | 235k | 34M |
 | [Kittipandas](https://youtube.com/@kittipandas) | 46 | 684 | 18k |
-| [Kittisaurus](https://youtube.com/@kittisaurus) | 316 | 2.8M | 650M |
+| [Kittisaurus](https://youtube.com/@kittisaurus) | 315 | 2.8M | 650M |
 | [Luvcat Home](https://youtube.com/@claireluvcat) | 4 | 179k | 1.8M |
 | [스튜디오 그냥](https://youtube.com/@studiognyang) | 712 | 3.7M | 1.5B |
 | [크집사](https://youtube.com/@claire_luvcat) | 1.5k | 1.4M | 470M |
@@ -70,7 +70,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
-| [Birder King](https://youtube.com/@birderking) | 285 | 306k | 229M |
+| [Birder King](https://youtube.com/@birderking) | 286 | 307k | 230M |
 | [CAT TV](https://youtube.com/@cattvgames) | 722 | 141k | 60M |
 | [Patsy's Garden](https://youtube.com/@patsysgarden) | 130 | 43k | 19M |
 | [Paul Dinning](https://youtube.com/@pauldinningvideosforcats) | 1.8k | 840k | 700M |
@@ -81,24 +81,24 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
-| [Simon's Cat](https://youtube.com/@simonscat) | 865 | 6.7M | 1.9B |
-| [Simon's Cat Extra](https://youtube.com/@simonscatextra) | 1.2k | 969k | 290M |
+| [Simon's Cat](https://youtube.com/@simonscat) | 866 | 6.7M | 1.9B |
+| [Simon's Cat Extra](https://youtube.com/@simonscatextra) | 1.2k | 970k | 290M |
 
 ### Cat Charities / Rescue
 
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
 | [Blind Cat Rescue dynamic-channel-data Sanctuary, Inc](https://youtube.com/@blindcatrescuesanctuary) | 4.1k | 12k | 3.1M |
-| [CAT MAN CHRIS](https://youtube.com/@catmanchrispoole) | 171 | 936k | 171M |
+| [CAT MAN CHRIS](https://youtube.com/@catmanchrispoole) | 171 | 937k | 171M |
 | [Cats Protection](https://youtube.com/@catsprotection) | 448 | 47k | 20M |
-| [Robin Seplut](https://youtube.com/@robinseplut) | 5.8k | 1.6M | 581M |
+| [Robin Seplut](https://youtube.com/@robinseplut) | 5.8k | 1.6M | 582M |
 | [TinyKittens HQ](https://youtube.com/@tinykittens) | 1.5k | 259k | 207M |
 
 ### Cat Products / crafts
 
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
-| [CatCrazy](https://youtube.com/@catcrazychannel) | 524 | 220k | 3.1M |
+| [CatCrazy](https://youtube.com/@catcrazychannel) | 525 | 220k | 3.1M |
 | [Cat Lessons](https://youtube.com/@catlessons) | 76 | 80k | 27M |
 
 
