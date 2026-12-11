@@ -46,7 +46,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | [The Kits Cats](https://youtube.com/@drnworbskitscats) | 878 | 109k | 50M |
 | [Kitten Academy](https://youtube.com/@kittenacademy) | 3.1k | 235k | 34M |
 | [Kittipandas](https://youtube.com/@kittipandas) | 46 | 684 | 18k |
-| [Kittisaurus](https://youtube.com/@kittisaurus) | 315 | 2.8M | 650M |
+| [Kittisaurus](https://youtube.com/@kittisaurus) | 316 | 2.8M | 650M |
 | [Luvcat Home](https://youtube.com/@claireluvcat) | 4 | 179k | 1.8M |
 | [스튜디오 그냥](https://youtube.com/@studiognyang) | 712 | 3.7M | 1.5B |
 | [크집사](https://youtube.com/@claire_luvcat) | 1.5k | 1.4M | 470M |
@@ -71,17 +71,17 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
 | [Birder King](https://youtube.com/@birderking) | 286 | 307k | 230M |
-| [CAT TV](https://youtube.com/@cattvgames) | 722 | 141k | 60M |
+| [CAT TV](https://youtube.com/@cattvgames) | 724 | 141k | 60M |
 | [Patsy's Garden](https://youtube.com/@patsysgarden) | 130 | 43k | 19M |
 | [Paul Dinning](https://youtube.com/@pauldinningvideosforcats) | 1.8k | 840k | 700M |
-| [Red Squirrel Studios](https://youtube.com/@redsquirrelstudios) | 217 | 136k | 67M |
+| [Red Squirrel Studios](https://youtube.com/@redsquirrelstudios) | 218 | 136k | 67M |
 | [Relax My Cat - Relaxing Music for Cats](https://youtube.com/@relaxmycat) | 3.0k | 1.1M | 342M |
 
 ### Cat Animations
 
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
-| [Simon's Cat](https://youtube.com/@simonscat) | 866 | 6.7M | 1.9B |
+| [Simon's Cat](https://youtube.com/@simonscat) | 867 | 6.7M | 1.9B |
 | [Simon's Cat Extra](https://youtube.com/@simonscatextra) | 1.2k | 970k | 290M |
 
 ### Cat Charities / Rescue
@@ -90,7 +90,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | --- | --- | --- | --- |
 | [Blind Cat Rescue dynamic-channel-data Sanctuary, Inc](https://youtube.com/@blindcatrescuesanctuary) | 4.1k | 12k | 3.1M |
 | [CAT MAN CHRIS](https://youtube.com/@catmanchrispoole) | 171 | 937k | 171M |
-| [Cats Protection](https://youtube.com/@catsprotection) | 448 | 47k | 20M |
+| [Cats Protection](https://youtube.com/@catsprotection) | 449 | 47k | 20M |
 | [Robin Seplut](https://youtube.com/@robinseplut) | 5.8k | 1.6M | 582M |
 | [TinyKittens HQ](https://youtube.com/@tinykittens) | 1.5k | 259k | 207M |
 
@@ -98,7 +98,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
-| [CatCrazy](https://youtube.com/@catcrazychannel) | 525 | 220k | 3.1M |
+| [CatCrazy](https://youtube.com/@catcrazychannel) | 525 | 219k | 3.1M |
 | [Cat Lessons](https://youtube.com/@catlessons) | 76 | 80k | 27M |
 
 
