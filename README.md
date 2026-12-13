@@ -35,7 +35,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | [Arirang은 고양이들 내가 주인](https://youtube.com/@아리랑은고양이들) | 742 | 582k | 337M |
 | [Bad Cat](https://youtube.com/@badcattube) | 58 | 84k | 11M |
 | [CATMANTOO](https://youtube.com/@catmantoo) | 91 | 230k | 92M |
-| [CatVantage Story](https://youtube.com/@catvantagestory) | 54 | 5.4k | 903k |
+| [CatVantage Story](https://youtube.com/@catvantagestory) | 54 | 5.4k | 904k |
 | [Cole and Marmalade](https://youtube.com/@coleandmarmalade) | 503 | 1.4M | 445M |
 | [Dream dynamic-channel-data Diamond Cats](https://youtube.com/@dreamdiamondcats) | 72 | 413 | 124k |
 | [Funnycatsandnicefish](https://youtube.com/@funnycatsandnicefish) | 376 | 543k | 189M |
@@ -55,7 +55,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | [Miaou](https://youtube.com/@miaou-cat) | 6.8k | 149k | 134M |
 | [My 3 Feral Cats](https://youtube.com/@my3feralcats) | 3.2k | 3.2k | 1.3M |
 | [My Kitti Cats](https://youtube.com/@mykitticats) | 262 | 6.4k | 305k |
-| [Ozzie and Zeke](https://youtube.com/@ozzieandzeke) | 578 | 1.5k | 456k |
+| [Ozzie and Zeke](https://youtube.com/@ozzieandzeke) | 579 | 1.5k | 456k |
 | [Pastel Cat World](https://youtube.com/@pastelcatworld) | 3.0k | 314k | 289M |
 | [pawsthekitty](https://youtube.com/@pawsthekitty) | 112 | 657 | 132k |
 | [Oriental Cats Rexton dynamic-channel-data Bella](https://youtube.com/@rextonorientalcat) | 176 | 3.8k | 1.4M |
@@ -71,7 +71,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
 | [Birder King](https://youtube.com/@birderking) | 286 | 307k | 230M |
-| [CAT TV](https://youtube.com/@cattvgames) | 724 | 141k | 60M |
+| [CAT TV](https://youtube.com/@cattvgames) | 726 | 142k | 60M |
 | [Patsy's Garden](https://youtube.com/@patsysgarden) | 130 | 43k | 19M |
 | [Paul Dinning](https://youtube.com/@pauldinningvideosforcats) | 1.8k | 841k | 700M |
 | [Red Squirrel Studios](https://youtube.com/@redsquirrelstudios) | 218 | 136k | 68M |
@@ -82,7 +82,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
 | [Simon's Cat](https://youtube.com/@simonscat) | 870 | 6.7M | 1.9B |
-| [Simon's Cat Extra](https://youtube.com/@simonscatextra) | 1.2k | 971k | 291M |
+| [Simon's Cat Extra](https://youtube.com/@simonscatextra) | 1.2k | 972k | 291M |
 
 ### Cat Charities / Rescue
 
