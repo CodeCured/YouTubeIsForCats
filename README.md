@@ -10,7 +10,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | [Anakin The Two Legged Cat](https://youtube.com/@anakintwolegs) | 76 | 14k | 5.1M |
 | [The Baron: Fat Cat](https://youtube.com/@thebaronfatcat6603) | 54 | 1.6k | 900k |
 | [Boy The Aussie Cat](https://youtube.com/@boytheaussiecat) | 356 | 3.1k | 313k |
-| [Alvi cat channel](https://youtube.com/@alvicatchannel) | 338 | 71k | 17M |
+| [Alvi cat channel](https://youtube.com/@alvicatchannel) | 339 | 71k | 17M |
 | [Frozen Kitten](https://youtube.com/@frozenkitten) | 92 | 64k | 7.2M |
 | [Why I smile](https://youtube.com/@whyismile) | 32 | 23 | 25k |
 | [Hosico Cat](https://youtube.com/@hosico_cat) | 1.1k | 421k | 135M |
@@ -48,7 +48,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | [Kittipandas](https://youtube.com/@kittipandas) | 46 | 684 | 18k |
 | [Kittisaurus](https://youtube.com/@kittisaurus) | 318 | 2.8M | 651M |
 | [Luvcat Home](https://youtube.com/@claireluvcat) | 4 | 179k | 1.8M |
-| [스튜디오 그냥](https://youtube.com/@studiognyang) | 712 | 3.7M | 1.5B |
+| [스튜디오 그냥](https://youtube.com/@studiognyang) | 713 | 3.7M | 1.5B |
 | [크집사](https://youtube.com/@claire_luvcat) | 1.5k | 1.4M | 471M |
 | [Krzysztof Smejlis](https://youtube.com/@bobonikita) | 510 | 39k | 36M |
 | [Maggie and Brophy](https://youtube.com/@maggieandbrophy1327) | 309 | 3.4k | 835k |
@@ -70,19 +70,19 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
-| [Birder King](https://youtube.com/@birderking) | 287 | 308k | 232M |
-| [CAT TV](https://youtube.com/@cattvgames) | 730 | 143k | 61M |
+| [Birder King](https://youtube.com/@birderking) | 287 | 309k | 233M |
+| [CAT TV](https://youtube.com/@cattvgames) | 732 | 143k | 61M |
 | [Patsy's Garden](https://youtube.com/@patsysgarden) | 130 | 43k | 19M |
 | [Paul Dinning](https://youtube.com/@pauldinningvideosforcats) | 1.8k | 841k | 702M |
-| [Red Squirrel Studios](https://youtube.com/@redsquirrelstudios) | 219 | 138k | 69M |
+| [Red Squirrel Studios](https://youtube.com/@redsquirrelstudios) | 219 | 138k | 70M |
 | [Relax My Cat - Relaxing Music for Cats](https://youtube.com/@relaxmycat) | 3.0k | 1.1M | 343M |
 
 ### Cat Animations
 
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
-| [Simon's Cat](https://youtube.com/@simonscat) | 872 | 6.7M | 1.9B |
-| [Simon's Cat Extra](https://youtube.com/@simonscatextra) | 1.2k | 976k | 295M |
+| [Simon's Cat](https://youtube.com/@simonscat) | 873 | 6.7M | 1.9B |
+| [Simon's Cat Extra](https://youtube.com/@simonscatextra) | 1.2k | 977k | 295M |
 
 ### Cat Charities / Rescue
 
@@ -90,7 +90,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | --- | --- | --- | --- |
 | [Blind Cat Rescue dynamic-channel-data Sanctuary, Inc](https://youtube.com/@blindcatrescuesanctuary) | 4.1k | 12k | 3.1M |
 | [CAT MAN CHRIS](https://youtube.com/@catmanchrispoole) | 172 | 937k | 171M |
-| [Cats Protection](https://youtube.com/@catsprotection) | 450 | 47k | 20M |
+| [Cats Protection](https://youtube.com/@catsprotection) | 451 | 47k | 20M |
 | [Robin Seplut](https://youtube.com/@robinseplut) | 5.8k | 1.6M | 582M |
 | [TinyKittens HQ](https://youtube.com/@tinykittens) | 1.5k | 259k | 208M |
 
