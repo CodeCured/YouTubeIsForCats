@@ -13,7 +13,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | [Alvi cat channel](https://youtube.com/@alvicatchannel) | 339 | 71k | 17M |
 | [Frozen Kitten](https://youtube.com/@frozenkitten) | 92 | 64k | 7.2M |
 | [Why I smile](https://youtube.com/@whyismile) | 32 | 23 | 25k |
-| [Hosico Cat](https://youtube.com/@hosico_cat) | 1.1k | 421k | 135M |
+| [Hosico Cat](https://youtube.com/@hosico_cat) | 1.1k | 421k | 136M |
 | [Jonasek The Cat](https://youtube.com/@jonasekthecat) | 58 | 29k | 8.3M |
 | [Lil Bowie Cat](https://youtube.com/@lilbowiecat9121) | 8 | 100 | 9.3k |
 | [Lil BUB](https://youtube.com/@lilbub) | 279 | 323k | 61M |
@@ -21,7 +21,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | [IAmNalaCat](https://youtube.com/@iamnalacat) | 109 | 29k | 1.3M |
 | [N2 Cat Crew](https://youtube.com/@n2catcrew) | 338 | 158k | 60M |
 | [Puko's Porch](https://youtube.com/@pukosporch) | 89 | 1.7k | 362k |
-| [CatPusic Team](https://youtube.com/@catpusicteam) | 360 | 2.1M | 881M |
+| [CatPusic Team](https://youtube.com/@catpusicteam) | 360 | 2.1M | 882M |
 | [Cat Roxy Rocker Kitty](https://youtube.com/@rockerroxy) | 116 | 3.2k | 211k |
 | [Sissi The Red Cat](https://youtube.com/@veterinarylife) | 471 | 33k | 3.3M |
 | [The Six Cats Parade](https://youtube.com/@thesixcatsparade) | 421 | 762 | 630k |
@@ -35,7 +35,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | [Arirang은 고양이들 내가 주인](https://youtube.com/@아리랑은고양이들) | 742 | 582k | 337M |
 | [Bad Cat](https://youtube.com/@badcattube) | 58 | 84k | 11M |
 | [CATMANTOO](https://youtube.com/@catmantoo) | 91 | 230k | 92M |
-| [CatVantage Story](https://youtube.com/@catvantagestory) | 54 | 5.4k | 906k |
+| [CatVantage Story](https://youtube.com/@catvantagestory) | 54 | 5.4k | 907k |
 | [Cole and Marmalade](https://youtube.com/@coleandmarmalade) | 503 | 1.4M | 445M |
 | [Dream dynamic-channel-data Diamond Cats](https://youtube.com/@dreamdiamondcats) | 72 | 413 | 124k |
 | [Funnycatsandnicefish](https://youtube.com/@funnycatsandnicefish) | 376 | 542k | 189M |
@@ -71,9 +71,9 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
 | [Birder King](https://youtube.com/@birderking) | 287 | 309k | 233M |
-| [CAT TV](https://youtube.com/@cattvgames) | 732 | 143k | 61M |
+| [CAT TV](https://youtube.com/@cattvgames) | 732 | 143k | 62M |
 | [Patsy's Garden](https://youtube.com/@patsysgarden) | 130 | 43k | 19M |
-| [Paul Dinning](https://youtube.com/@pauldinningvideosforcats) | 1.8k | 841k | 702M |
+| [Paul Dinning](https://youtube.com/@pauldinningvideosforcats) | 1.8k | 841k | 703M |
 | [Red Squirrel Studios](https://youtube.com/@redsquirrelstudios) | 219 | 138k | 70M |
 | [Relax My Cat - Relaxing Music for Cats](https://youtube.com/@relaxmycat) | 3.0k | 1.1M | 343M |
 
@@ -81,7 +81,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
-| [Simon's Cat](https://youtube.com/@simonscat) | 873 | 6.7M | 1.9B |
+| [Simon's Cat](https://youtube.com/@simonscat) | 874 | 6.7M | 1.9B |
 | [Simon's Cat Extra](https://youtube.com/@simonscatextra) | 1.2k | 977k | 295M |
 
 ### Cat Charities / Rescue
