@@ -71,10 +71,10 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
 | [Birder King](https://youtube.com/@birderking) | 287 | 309k | 233M |
-| [CAT TV](https://youtube.com/@cattvgames) | 732 | 143k | 62M |
+| [CAT TV](https://youtube.com/@cattvgames) | 734 | 143k | 62M |
 | [Patsy's Garden](https://youtube.com/@patsysgarden) | 130 | 43k | 19M |
-| [Paul Dinning](https://youtube.com/@pauldinningvideosforcats) | 1.8k | 841k | 703M |
-| [Red Squirrel Studios](https://youtube.com/@redsquirrelstudios) | 219 | 138k | 70M |
+| [Paul Dinning](https://youtube.com/@pauldinningvideosforcats) | 1.8k | 842k | 703M |
+| [Red Squirrel Studios](https://youtube.com/@redsquirrelstudios) | 219 | 139k | 70M |
 | [Relax My Cat - Relaxing Music for Cats](https://youtube.com/@relaxmycat) | 3.0k | 1.1M | 343M |
 
 ### Cat Animations
@@ -98,7 +98,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
-| [CatCrazy](https://youtube.com/@catcrazychannel) | 527 | 219k | 3.1M |
+| [CatCrazy](https://youtube.com/@catcrazychannel) | 526 | 219k | 3.1M |
 | [Cat Lessons](https://youtube.com/@catlessons) | 76 | 80k | 27M |
 
 
