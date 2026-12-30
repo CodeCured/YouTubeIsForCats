@@ -21,10 +21,10 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | [IAmNalaCat](https://youtube.com/@iamnalacat) | 109 | 29k | 1.3M |
 | [N2 Cat Crew](https://youtube.com/@n2catcrew) | 338 | 158k | 60M |
 | [Puko's Porch](https://youtube.com/@pukosporch) | 89 | 1.7k | 362k |
-| [CatPusic Team](https://youtube.com/@catpusicteam) | 360 | 2.1M | 883M |
-| [Cat Roxy Rocker Kitty](https://youtube.com/@rockerroxy) | 116 | 3.2k | 212k |
+| [CatPusic Team](https://youtube.com/@catpusicteam) | 360 | 2.1M | 884M |
+| [Cat Roxy Rocker Kitty](https://youtube.com/@rockerroxy) | 117 | 3.2k | 212k |
 | [Sissi The Red Cat](https://youtube.com/@veterinarylife) | 471 | 33k | 3.3M |
-| [The Six Cats Parade](https://youtube.com/@thesixcatsparade) | 421 | 761 | 630k |
+| [The Six Cats Parade](https://youtube.com/@thesixcatsparade) | 421 | 761 | 631k |
 | [smoothiethecat](https://youtube.com/@smoothiethecat) | 159 | 141k | 26M |
 | [TheMeanKitty](https://youtube.com/@themeankitty) | 210 | 1.4M | 384M |
 
@@ -42,7 +42,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | [GBC Cats](https://youtube.com/@gbccats) | 8 | 49k | 14k |
 | [Ginger Kitties Four](https://youtube.com/@gingerkittiesfour) | 519 | 410k | 160M |
 | [Hot Rocket Bengal Cats](https://youtube.com/@hotrocketbengalcats) | 27 | 12k | 3.8M |
-| [Jennifer Morales - Feline Films](https://youtube.com/@jennifermoralesfelinefilms) | 943 | 24k | 3.8M |
+| [Jennifer Morales - Feline Films](https://youtube.com/@jennifermoralesfelinefilms) | 944 | 25k | 3.8M |
 | [The Kits Cats](https://youtube.com/@drnworbskitscats) | 878 | 109k | 50M |
 | [Kitten Academy](https://youtube.com/@kittenacademy) | 3.1k | 235k | 34M |
 | [Kittipandas](https://youtube.com/@kittipandas) | 46 | 684 | 18k |
@@ -54,7 +54,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | [Maggie and Brophy](https://youtube.com/@maggieandbrophy1327) | 309 | 3.4k | 835k |
 | [Miaou](https://youtube.com/@miaou-cat) | 6.8k | 149k | 134M |
 | [My 3 Feral Cats](https://youtube.com/@my3feralcats) | 3.2k | 3.2k | 1.3M |
-| [My Kitti Cats](https://youtube.com/@mykitticats) | 263 | 6.4k | 305k |
+| [My Kitti Cats](https://youtube.com/@mykitticats) | 263 | 6.4k | 306k |
 | [Ozzie and Zeke](https://youtube.com/@ozzieandzeke) | 580 | 1.5k | 459k |
 | [Pastel Cat World](https://youtube.com/@pastelcatworld) | 3.0k | 314k | 290M |
 | [pawsthekitty](https://youtube.com/@pawsthekitty) | 112 | 656 | 132k |
@@ -70,7 +70,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
-| [Birder King](https://youtube.com/@birderking) | 287 | 309k | 233M |
+| [Birder King](https://youtube.com/@birderking) | 287 | 310k | 234M |
 | [CAT TV](https://youtube.com/@cattvgames) | 734 | 143k | 62M |
 | [Patsy's Garden](https://youtube.com/@patsysgarden) | 130 | 43k | 19M |
 | [Paul Dinning](https://youtube.com/@pauldinningvideosforcats) | 1.8k | 842k | 703M |
@@ -82,7 +82,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
 | [Simon's Cat](https://youtube.com/@simonscat) | 874 | 6.7M | 1.9B |
-| [Simon's Cat Extra](https://youtube.com/@simonscatextra) | 1.2k | 978k | 297M |
+| [Simon's Cat Extra](https://youtube.com/@simonscatextra) | 1.2k | 979k | 297M |
 
 ### Cat Charities / Rescue
 
