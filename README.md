@@ -24,7 +24,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | [CatPusic Team](https://youtube.com/@catpusicteam) | 360 | 2.1M | 884M |
 | [Cat Roxy Rocker Kitty](https://youtube.com/@rockerroxy) | 117 | 3.2k | 212k |
 | [Sissi The Red Cat](https://youtube.com/@veterinarylife) | 471 | 33k | 3.3M |
-| [The Six Cats Parade](https://youtube.com/@thesixcatsparade) | 421 | 761 | 631k |
+| [The Six Cats Parade](https://youtube.com/@thesixcatsparade) | 421 | 762 | 631k |
 | [smoothiethecat](https://youtube.com/@smoothiethecat) | 159 | 141k | 26M |
 | [TheMeanKitty](https://youtube.com/@themeankitty) | 210 | 1.4M | 384M |
 
@@ -71,9 +71,9 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
 | [Birder King](https://youtube.com/@birderking) | 287 | 310k | 234M |
-| [CAT TV](https://youtube.com/@cattvgames) | 734 | 143k | 62M |
+| [CAT TV](https://youtube.com/@cattvgames) | 736 | 144k | 62M |
 | [Patsy's Garden](https://youtube.com/@patsysgarden) | 130 | 43k | 19M |
-| [Paul Dinning](https://youtube.com/@pauldinningvideosforcats) | 1.8k | 842k | 703M |
+| [Paul Dinning](https://youtube.com/@pauldinningvideosforcats) | 1.8k | 842k | 704M |
 | [Red Squirrel Studios](https://youtube.com/@redsquirrelstudios) | 219 | 139k | 71M |
 | [Relax My Cat - Relaxing Music for Cats](https://youtube.com/@relaxmycat) | 3.0k | 1.1M | 343M |
 
@@ -82,7 +82,7 @@ This list updates once a day, feel free to [add any missing channels](#add-a-cha
 | Channel ↕ | # Videos ↕ | Subscribers ↕ | Views ↕ |
 | --- | --- | --- | --- |
 | [Simon's Cat](https://youtube.com/@simonscat) | 874 | 6.7M | 1.9B |
-| [Simon's Cat Extra](https://youtube.com/@simonscatextra) | 1.2k | 979k | 297M |
+| [Simon's Cat Extra](https://youtube.com/@simonscatextra) | 1.2k | 979k | 298M |
 
 ### Cat Charities / Rescue
 
